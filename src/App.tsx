@@ -493,19 +493,37 @@ export default function App() {
         </section>
 
         {/* About Section */}
-        <section id="about" className="py-24 px-4 md:px-8 bg-brand-light/30 overflow-hidden">
-          <div className="max-w-7xl mx-auto">
+        <section id="about" className="py-24 px-4 md:px-8 relative overflow-hidden rounded-[3.5rem] mx-4 md:mx-8 mb-16 group">
+          {/* Background Image with Overlay */}
+          <div className="absolute inset-0 z-0">
+            <img 
+              src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&q=80&w=2670" 
+              alt="London City" 
+              className="w-full h-full object-cover grayscale opacity-20 transition-transform duration-[20s] ease-linear group-hover:scale-110"
+            />
+            <div className="absolute inset-0 bg-brand-light/40 backdrop-blur-[1px]" />
+          </div>
+
+          <div className="max-w-7xl mx-auto relative z-10">
             <div className="mb-20">
-              <span className="text-[10px] font-bold tracking-[0.4em] text-brand-primary uppercase mb-6 block">About Blue Planet Technologies</span>
+              <div className="flex items-center gap-4 mb-6">
+                <span className="text-[10px] font-bold tracking-[0.4em] text-brand-primary uppercase block">About Blue Planet Technologies</span>
+                <img 
+                  src="https://flagcdn.com/w40/gb.png" 
+                  alt="UK Flag" 
+                  className="w-5 h-auto rounded-[2px] shadow-sm border border-white/50"
+                  referrerPolicy="no-referrer"
+                />
+              </div>
               <h2 className="text-5xl md:text-6xl font-serif text-brand-dark mb-8 tracking-tighter leading-tight">
                 Redefining How Organisations <br />
                 <span className="italic text-brand-primary">Manage Physical Assets</span>
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <p className="text-slate-500 text-base font-medium leading-relaxed">
+                <p className="text-slate-600 text-base font-medium leading-relaxed">
                   Blue Planet Technologies builds intelligent asset tracking software for multi-site organisations. Our platform is purpose-built for operational complexity — where efficiency and compliance matter most.
                 </p>
-                <p className="text-slate-500 text-base font-medium leading-relaxed">
+                <p className="text-slate-600 text-base font-medium leading-relaxed">
                   We work in partnership with our clients — tailoring the platform to your specific estate and systems. We don't just provide software; we deliver long-term operational improvements.
                 </p>
               </div>

@@ -627,7 +627,7 @@ function HeroSection() {
           alt="Modern City" 
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/90 via-brand-dark/40 to-transparent" />
       </div>
 
       <div className="relative z-10 w-full max-w-4xl">
@@ -645,6 +645,10 @@ function HeroSection() {
             Know Where Every <br />
             Asset <span className="text-brand-primary">Is.</span> Always.
           </h1>
+
+          <p className="text-lg md:text-xl text-white/90 font-medium max-w-2xl mb-12 leading-relaxed">
+            Blue Planet Technologies delivers an intelligent, AI-driven platform that gives your operations team complete, real-time visibility over every physical asset.
+          </p>
 
           <div className="flex flex-wrap gap-4 items-center">
             <button className="bg-white text-brand-dark px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:bg-brand-primary-light transition-colors group">
@@ -991,7 +995,7 @@ function StepItem({ number, icon, title, description }: { number: string, icon: 
           {icon}
         </div>
         
-        <div className="mt-auto">
+        <div>
           <h3 className="text-2xl font-serif text-white mb-4 tracking-tight group-hover:text-brand-primary transition-colors">
             {title}
           </h3>
